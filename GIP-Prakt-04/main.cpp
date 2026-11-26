@@ -67,6 +67,38 @@ int busfahrplan() {
     return 0;
 }
 
+int compare5Nums() {
+    int input, biggest, smallest, smallest_i, biggest_i;
+    for (int i=1; i<5+1; i++) {
+        
+        cout << "Bitte geben Sie die " << i <<". Zahl ein: ? ";
+
+        cin >> input;
+
+        if (i==1) {
+            biggest = input;
+            biggest_i = i;
+            smallest = input;
+            smallest_i = i;
+        }
+
+        if (input > biggest) {
+            biggest = input;
+            biggest_i = i;
+        }
+        else if (input < smallest){
+            smallest = input;
+            smallest_i = i;
+        }
+
+    }
+    cout << "Die " << smallest_i << ". Zahl war die kleinste der eingegebenen Zahlen und lautet: " << smallest << endl;
+    cout << "Die " << biggest_i << ". Zahl war die größte der eingegebenen Zahlen und lautet: " << biggest << endl;
+
+    return 0;
+}
+
 int main() {
-    return busfahrplan();
+    cout << "===//====" << endl;
+    return 0;
 }
